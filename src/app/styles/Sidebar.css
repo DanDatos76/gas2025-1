@@ -1,0 +1,45 @@
+.sidebar {
+  width: 220px;
+  background: #1f2c3e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px;
+  min-height: 100vh;
+}
+
+.sidebar-logo {
+  font-size: 20px;
+  height: 25px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-nav ul li {
+  margin: 15px 0;
+}
+
+.sidebar-nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar-nav ul li a:hover {
+  background: #007bff;
+}
+
+#logo {
+  width: 50px;
+  height: auto;
+}
